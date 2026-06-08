@@ -5,31 +5,49 @@
 
 @layer base {
   :root {
-    --background: 210 11% 7%;
+    /* Background: Deep Brown/Black */
+    --background: 24 20% 7%;
     --foreground: 0 0% 98%;
-    --card: 210 11% 10%;
+    
+    /* Card & Popover: Slightly lighter browns */
+    --card: 24 20% 10%;
     --card-foreground: 0 0% 98%;
-    --popover: 210 11% 7%;
+    --popover: 24 20% 7%;
     --popover-foreground: 0 0% 98%;
-    --primary: 212 80% 42%;
+    
+    /* Primary: Red */
+    --primary: 0 72% 51%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 210 11% 15%;
+    
+    /* Secondary: Muted Brown */
+    --secondary: 24 15% 15%;
     --secondary-foreground: 0 0% 98%;
-    --muted: 210 11% 15%;
-    --muted-foreground: 215 20% 65%;
-    --accent: 145 100% 39%;
-    --accent-foreground: 210 11% 7%;
+    
+    /* Muted: Lighter brown for text/backgrounds */
+    --muted: 24 10% 20%;
+    --muted-foreground: 25 10% 65%;
+    
+    /* Accent: Yellow/Gold */
+    --accent: 47 95% 55%;
+    --accent-foreground: 24 20% 7%;
+    
+    /* Destructive remains Red but tweaked for the theme */
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 210 11% 20%;
-    --input: 210 11% 20%;
-    --ring: 212 80% 42%;
+    
+    /* Borders & Inputs */
+    --border: 24 10% 20%;
+    --input: 24 10% 20%;
+    --ring: 0 72% 51%;
+    
     --radius: 1rem;
-    --chart-1: 212 80% 42%;
-    --chart-2: 145 100% 39%;
-    --chart-3: 197 37% 24%;
+    
+    /* Chart colors updated to match the Red/Yellow/Brown theme */
+    --chart-1: 0 72% 51%;
+    --chart-2: 47 95% 55%;
+    --chart-3: 25 30% 35%;
     --chart-4: 43 74% 66%;
-    --chart-5: 27 87% 67%;
+    --chart-5: 15 87% 67%;
   }
 }
 
