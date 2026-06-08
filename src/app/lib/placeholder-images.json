@@ -1,0 +1,35 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "profile-hero",
+      "description": "Professional profile photo of Ivan Imroj",
+      "imageUrl": "https://picsum.photos/seed/imroj-1/600/800",
+      "imageHint": "professional man"
+    },
+    {
+      "id": "cricket-analysis",
+      "description": "Cricket match analysis visual",
+      "imageUrl": "https://picsum.photos/seed/cricket-2/800/600",
+      "imageHint": "cricket stadium"
+    },
+    {
+      "id": "design-portfolio",
+      "description": "Canva and Illustrator designs",
+      "imageUrl": "https://picsum.photos/seed/design-3/800/600",
+      "imageHint": "graphic design"
+    },
+    {
+      "id": "video-editing",
+      "description": "Video editing projects preview",
+      "imageUrl": "https://picsum.photos/seed/video-4/800/600",
+      "imageHint": "video editing"
+    },
+    {
+      "id": "poetry-writing",
+      "description": "Creative writing and poetry",
+      "imageUrl": "https://picsum.photos/seed/poetry-5/800/600",
+      "imageHint": "poetry desk"
+    }
+  ]
+}
