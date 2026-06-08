@@ -1,4 +1,3 @@
-
 "use client"
 
 import React from 'react'
@@ -32,13 +31,15 @@ export function BentoGrid() {
           <Card className="col-span-1 lg:col-span-2 row-span-2 overflow-hidden group">
             <div className="relative h-full flex flex-col">
               <div className="h-48 relative overflow-hidden">
-                <Image 
-                  src={images.cricket?.imageUrl || ''} 
-                  alt="Cricket Analysis" 
-                  fill 
-                  className="object-cover group-hover:scale-105 transition-transform duration-500" 
-                  data-ai-hint="cricket stadium"
-                />
+                {images.cricket?.imageUrl && (
+                  <Image 
+                    src={images.cricket.imageUrl} 
+                    alt="Cricket Analysis" 
+                    fill 
+                    className="object-cover group-hover:scale-105 transition-transform duration-500" 
+                    data-ai-hint="cricket stadium"
+                  />
+                )}
                 <div className="absolute inset-0 bg-gradient-to-t from-card to-transparent" />
               </div>
               <div className="p-6 flex-1 flex flex-col justify-between">

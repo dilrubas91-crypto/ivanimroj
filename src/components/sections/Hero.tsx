@@ -1,4 +1,3 @@
-
 "use client"
 
 import React from 'react'
@@ -50,13 +49,15 @@ export function Hero() {
 
           <div className="flex-1 relative animate-fade-in-up [animation-delay:200ms]">
             <div className="relative w-[300px] h-[400px] lg:w-[450px] lg:h-[600px] rounded-3xl overflow-hidden border-4 border-card shadow-2xl">
-              <Image 
-                src={profileImage?.imageUrl || ''} 
-                alt={profileImage?.description || ''} 
-                fill
-                className="object-cover"
-                data-ai-hint={profileImage?.imageHint}
-              />
+              {profileImage?.imageUrl && (
+                <Image 
+                  src={profileImage.imageUrl} 
+                  alt={profileImage.description || 'Profile Photo'} 
+                  fill
+                  className="object-cover"
+                  data-ai-hint={profileImage.imageHint}
+                />
+              )}
             </div>
             {/* Decorative elements */}
             <div className="absolute -z-10 -bottom-10 -right-10 w-64 h-64 bg-primary/20 blur-[100px] rounded-full" />
