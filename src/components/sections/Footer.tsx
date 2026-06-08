@@ -12,7 +12,10 @@ export function Footer() {
             <span className="text-primary">IMROJ</span>
             <span className="bg-accent text-accent-foreground px-1.5 py-0.5 rounded italic">VERSE</span>
           </div>
-          <p className="text-xs text-muted-foreground font-body italic">© {new Date().getFullYear()} Ivan Imroj. All rights reserved.</p>
+          <div className="space-y-1 text-center md:text-left">
+            <p className="text-xs text-muted-foreground font-body italic">© {new Date().getFullYear()} Ivan Imroj. All rights reserved.</p>
+            <p className="text-[10px] text-muted-foreground font-headline uppercase tracking-widest opacity-70">Developed by <span className="text-accent font-bold">MA Mahi</span></p>
+          </div>
         </div>
         
         <div className="flex gap-8 text-sm text-muted-foreground font-body">
