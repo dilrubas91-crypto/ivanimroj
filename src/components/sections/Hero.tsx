@@ -1,3 +1,4 @@
+
 "use client"
 
 import React from 'react'
@@ -24,7 +25,7 @@ export function Hero() {
               <p className="text-xl lg:text-2xl text-muted-foreground font-body max-w-2xl leading-relaxed">
                 Information Science & Library Management major with a deep interest in 
                 <span className="text-accent font-semibold italic"> Psychology</span> and 
-                <span className="text-primary font-semibold italic"> Cricket Analysis</span>.
+                <span className="text-accent font-semibold italic"> Cricket Analysis</span>.
               </p>
             </div>
 
