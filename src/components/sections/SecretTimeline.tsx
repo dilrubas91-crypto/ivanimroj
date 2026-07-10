@@ -5,12 +5,19 @@ import React, { useState } from 'react'
 import { Card } from '@/components/ui/card'
 import { Input } from '@/components/ui/input'
 import { Button } from '@/components/ui/button'
-import { Lock, Unlock, Heart, ShieldAlert, Calendar } from 'lucide-react'
+import { Lock, Unlock, Heart, ShieldAlert, Zap } from 'lucide-react'
 
 const SECRET_DATA = [
-  { year: '2020', title: 'Chapter 1: The First Melody', detail: 'A shared love for classical poetry and evening walks.', category: 'Private' },
-  { year: '2022', title: 'Chapter 2: The Architect', detail: 'Connecting through design and big dreams for the future.', category: 'Private' },
-  { year: '2024', title: 'Chapter 3: Current Verse', detail: 'The one who understands the silence between the words.', category: 'Private' },
+  { year: '2019', title: 'Sumiya Akter Shima', detail: 'Main Frame', category: 'Primary' },
+  { year: '2020', title: 'Bushra Jahan Prova', detail: 'Main Frame', category: 'Primary' },
+  { year: '2021', title: 'Nowrin Islam Nondini', detail: 'Main Frame', category: 'Primary' },
+  { year: '2022', title: 'Samira Khansur', detail: 'Main Frame', category: 'Primary' },
+  { year: '2023', title: 'Samira Khansur + Marzia Munni', detail: 'Main Frame', category: 'Primary' },
+  { year: '2024', title: 'Nova Khan', detail: 'Main Frame', category: 'Primary' },
+  { year: '2025', title: 'Nobody', detail: 'A quiet year of reflection', category: 'Primary' },
+  { year: '2026', title: 'Afra Anam Khanam', detail: 'Future Prospect', category: 'Primary' },
+  { year: 'Current', title: 'Nushrat Subnim', detail: 'Transient - "On and Off"', category: 'Complicated' },
+  { year: 'Current', title: 'Sumaiya Akter Sreya', detail: 'Transient - "On and Off"', category: 'Complicated' },
 ]
 
 export function SecretTimeline() {
@@ -111,7 +118,7 @@ export function SecretTimeline() {
                       
                       <div className="flex gap-4">
                         <div className="p-3 bg-accent/10 rounded-full group-hover:bg-accent group-hover:text-accent-foreground transition-all shrink-0 h-fit">
-                          <Heart className="w-5 h-5" />
+                          {item.category === 'Primary' ? <Heart className="w-5 h-5" /> : <Zap className="w-5 h-5" />}
                         </div>
                         <div>
                           <h3 className="text-xl font-headline font-bold text-foreground mb-1">{item.title}</h3>
