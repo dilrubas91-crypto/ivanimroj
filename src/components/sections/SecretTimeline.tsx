@@ -88,32 +88,43 @@ export function SecretTimeline() {
               <div className="h-px flex-1 bg-gradient-to-l from-transparent to-primary/30" />
             </div>
 
-            <div className="grid gap-6">
-              {SECRET_DATA.map((item, index) => (
-                <Card key={index} className="p-6 border-l-4 border-l-accent hover:border-accent transition-colors group">
-                  <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
-                    <div className="flex items-center gap-4">
-                      <div className="p-3 bg-accent/10 rounded-full group-hover:bg-accent group-hover:text-accent-foreground transition-all">
-                        <Heart className="w-5 h-5" />
-                      </div>
-                      <div>
-                        <div className="flex items-center gap-2 mb-1">
-                          <span className="text-accent font-headline font-black tracking-tighter text-xl">{item.year}</span>
-                          <span className="text-[10px] uppercase tracking-widest bg-muted px-2 py-0.5 rounded text-muted-foreground">{item.category}</span>
+            <div className="relative">
+              {/* Vertical line */}
+              <div className="absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-px bg-border hidden md:block" />
+
+              <div className="space-y-12">
+                {SECRET_DATA.map((item, index) => (
+                  <div 
+                    key={index} 
+                    className={`relative flex items-center justify-center md:justify-between ${index % 2 === 0 ? 'md:flex-row-reverse' : ''}`}
+                  >
+                    {/* Timeline dot */}
+                    <div className="hidden md:block w-5 h-5 rounded-full bg-accent border-4 border-background absolute left-1/2 -translate-x-1/2 z-10" />
+                    
+                    <Card className="w-full md:w-[45%] p-6 hover:border-accent transition-colors group border-l-4 border-l-accent">
+                      <div className="flex justify-between items-start mb-4">
+                        <div className="flex items-center gap-2">
+                          <span className="text-accent font-headline font-black tracking-tighter text-2xl">{item.year}</span>
                         </div>
-                        <h3 className="text-xl font-headline font-bold text-foreground">{item.title}</h3>
-                        <p className="text-muted-foreground font-body mt-2 italic text-sm">{item.detail}</p>
+                        <span className="text-[10px] uppercase tracking-widest bg-muted px-2 py-0.5 rounded text-muted-foreground">{item.category}</span>
                       </div>
-                    </div>
-                    <div className="hidden md:block">
-                       <Calendar className="w-12 h-12 text-white/5" />
-                    </div>
+                      
+                      <div className="flex gap-4">
+                        <div className="p-3 bg-accent/10 rounded-full group-hover:bg-accent group-hover:text-accent-foreground transition-all shrink-0 h-fit">
+                          <Heart className="w-5 h-5" />
+                        </div>
+                        <div>
+                          <h3 className="text-xl font-headline font-bold text-foreground mb-1">{item.title}</h3>
+                          <p className="text-muted-foreground font-body italic text-sm leading-relaxed">{item.detail}</p>
+                        </div>
+                      </div>
+                    </Card>
                   </div>
-                </Card>
-              ))}
+                ))}
+              </div>
             </div>
 
-            <div className="mt-12 text-center">
+            <div className="mt-16 text-center">
               <Button 
                 variant="ghost" 
                 onClick={() => setIsLoggedIn(false)}
