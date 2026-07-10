@@ -16,8 +16,8 @@ const SECRET_DATA = [
   { year: '2024', title: 'Nova Khan', detail: 'Main Frame - BAF Shaheen College', category: 'Primary' },
   { year: '2025', title: 'Nobody', detail: 'A quiet year of reflection', category: 'Primary' },
   { year: '2026', title: 'Afra Anam Khanam', detail: 'Future Prospect - Dhaka University', category: 'Primary' },
-  { year: 'Perennial', title: 'Nushrat Subnim', detail: 'Off-time Connection (Transient but ever-present)', category: 'Off-Time' },
-  { year: 'Perennial', title: 'Sumaiya Akter Sreya', detail: 'Off-time Connection (Transient but ever-present)', category: 'Off-Time' },
+  { year: 'Off-Time', title: 'Nushrat Subnim', detail: 'Off-time Connection (Transient but ever-present)', category: 'Off-Time' },
+  { year: 'Off-Time', title: 'Sumaiya Akter Sreya', detail: 'Off-time Connection (Transient but ever-present)', category: 'Off-Time' },
 ]
 
 export function SecretTimeline() {
