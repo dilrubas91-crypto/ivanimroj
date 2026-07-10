@@ -8,14 +8,14 @@ import { Button } from '@/components/ui/button'
 import { Lock, Unlock, Heart, ShieldAlert, Zap, Ghost } from 'lucide-react'
 
 const SECRET_DATA = [
-  { year: '2019', title: 'Sumiya Akter Shima', detail: 'Main Frame', category: 'Primary' },
-  { year: '2020', title: 'Bushra Jahan Prova', detail: 'Main Frame', category: 'Primary' },
-  { year: '2021', title: 'Nowrin Islam Nondini', detail: 'Main Frame', category: 'Primary' },
-  { year: '2022', title: 'Samira Khansur', detail: 'Main Frame', category: 'Primary' },
-  { year: '2023', title: 'Samira Khansur + Marzia Munni', detail: 'Main Frame', category: 'Primary' },
-  { year: '2024', title: 'Nova Khan', detail: 'Main Frame', category: 'Primary' },
+  { year: '2019', title: 'Sumiya Akter Shima', detail: 'Main Frame - Shere Bangla Nagar Govt Girls High School', category: 'Primary' },
+  { year: '2020', title: 'Bushra Jahan Prova', detail: 'Main Frame - Shere Bangla Nagar Govt Girls High School', category: 'Primary' },
+  { year: '2021', title: 'Nowrin Islam Nondini', detail: 'Main Frame - Shere Bangla Nagar Govt Girls High School', category: 'Primary' },
+  { year: '2022', title: 'Samira Khansur', detail: 'Main Frame - Shere Bangla Nagar Govt Girls High School', category: 'Primary' },
+  { year: '2023', title: 'Samira Khansur + Marzia Munni', detail: 'Main Frame - BAF Shaheen College (Marzia)', category: 'Primary' },
+  { year: '2024', title: 'Nova Khan', detail: 'Main Frame - BAF Shaheen College', category: 'Primary' },
   { year: '2025', title: 'Nobody', detail: 'A quiet year of reflection', category: 'Primary' },
-  { year: '2026', title: 'Afra Anam Khanam', detail: 'Future Prospect', category: 'Primary' },
+  { year: '2026', title: 'Afra Anam Khanam', detail: 'Future Prospect - Dhaka University', category: 'Primary' },
   { year: 'Perennial', title: 'Nushrat Subnim', detail: 'Off-time Connection (Transient but ever-present)', category: 'Off-Time' },
   { year: 'Perennial', title: 'Sumaiya Akter Sreya', detail: 'Off-time Connection (Transient but ever-present)', category: 'Off-Time' },
 ]
