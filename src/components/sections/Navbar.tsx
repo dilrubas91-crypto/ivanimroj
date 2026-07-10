@@ -18,6 +18,7 @@ export function Navbar() {
           <Link href="#timeline" className="text-muted-foreground hover:text-primary transition-colors">Timeline</Link>
           <Link href="#bento" className="text-muted-foreground hover:text-primary transition-colors">Portfolio</Link>
           <Link href="#roadmap" className="text-muted-foreground hover:text-primary transition-colors">Roadmap</Link>
+          <Link href="#secret" className="text-muted-foreground hover:text-primary transition-colors">Vault</Link>
         </div>
 
         <Button className="font-headline font-semibold rounded-full px-6">
