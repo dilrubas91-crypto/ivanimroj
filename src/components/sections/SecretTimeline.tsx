@@ -5,7 +5,7 @@ import React, { useState } from 'react'
 import { Card } from '@/components/ui/card'
 import { Input } from '@/components/ui/input'
 import { Button } from '@/components/ui/button'
-import { Lock, Unlock, Heart, ShieldAlert, Zap } from 'lucide-react'
+import { Lock, Unlock, Heart, ShieldAlert, Zap, Ghost } from 'lucide-react'
 
 const SECRET_DATA = [
   { year: '2019', title: 'Sumiya Akter Shima', detail: 'Main Frame', category: 'Primary' },
@@ -16,8 +16,8 @@ const SECRET_DATA = [
   { year: '2024', title: 'Nova Khan', detail: 'Main Frame', category: 'Primary' },
   { year: '2025', title: 'Nobody', detail: 'A quiet year of reflection', category: 'Primary' },
   { year: '2026', title: 'Afra Anam Khanam', detail: 'Future Prospect', category: 'Primary' },
-  { year: 'Current', title: 'Nushrat Subnim', detail: 'Transient - "On and Off"', category: 'Complicated' },
-  { year: 'Current', title: 'Sumaiya Akter Sreya', detail: 'Transient - "On and Off"', category: 'Complicated' },
+  { year: 'Perennial', title: 'Nushrat Subnim', detail: 'Off-time Connection (Transient but ever-present)', category: 'Off-Time' },
+  { year: 'Perennial', title: 'Sumaiya Akter Sreya', detail: 'Off-time Connection (Transient but ever-present)', category: 'Off-Time' },
 ]
 
 export function SecretTimeline() {
@@ -118,7 +118,7 @@ export function SecretTimeline() {
                       
                       <div className="flex gap-4">
                         <div className="p-3 bg-accent/10 rounded-full group-hover:bg-accent group-hover:text-accent-foreground transition-all shrink-0 h-fit">
-                          {item.category === 'Primary' ? <Heart className="w-5 h-5" /> : <Zap className="w-5 h-5" />}
+                          {item.category === 'Primary' ? <Heart className="w-5 h-5" /> : <Ghost className="w-5 h-5" />}
                         </div>
                         <div>
                           <h3 className="text-xl font-headline font-bold text-foreground mb-1">{item.title}</h3>
